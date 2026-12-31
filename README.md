@@ -1,5 +1,7 @@
 # Leon Template
 
+> **Attribution.** The visual design of this page is the public *Leon* template, published freely as a learning template. This repository is my own rebuild of it: the markup, styles and script here are written by me, and I make no claim to the original design. If you are the original author and want it credited differently, contact me and I will change or remove it.
+
 Leon-style minimal agency template rebuilt by Amer Karim with plain HTML, CSS and JavaScript.
 
 **[Open it live](https://eng-amer-karim.pages.dev/Leon-Template/index.html)**
